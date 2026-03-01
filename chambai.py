@@ -40,7 +40,7 @@ def load_config(test_dir):
         "time_limit": 1.0,
         "default_score": 1.0,
         "custom_scores": {},
-        "test_format": "flat" 
+        "test_format": "themis" 
     }
     if os.path.isfile(config_path):
         try:
